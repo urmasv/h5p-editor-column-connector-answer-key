@@ -1,7 +1,7 @@
 # H5PEditor.ColumnConnectorAnswerKey
 
 Redaktori kaaslasteek (vidin) sisutüübile
-[H5P.ColumnConnector](https://github.com/urmasv/H5P.ColumnConnector) („Connect
+[H5P.ColumnConnector](https://github.com/urmasv/h5p-column-connector) („Connect
 with Lines”). Ei ole iseseisvalt käivitatav (`runnable: 0`).
 
 ## Mida see teeb
